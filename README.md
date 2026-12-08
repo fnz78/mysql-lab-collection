@@ -6,7 +6,7 @@ This repository contains a collection of **SQL laboratory exercises** completed 
 The lab work focuses on **Database Management Systems (DBMS)** concepts and practical implementation using **SQL**. These exercises helped me understand relational database design, query execution, data manipulation, advanced SQL programming, database automation, and normalization techniques.
 
 The programs and queries in this repository demonstrate practical knowledge in:
-
+ 
 - Database Creation  
 - Table Design using Constraints  
 - Data Manipulation Language (DML)  
